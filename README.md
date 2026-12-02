@@ -1,34 +1,38 @@
-# Megacity Weather
+# Awesome-Repo
 
-A small static web app showing live weather for the world's five most populated cities
-(by urban agglomeration, UN *World Urbanization Prospects 2025*):
+A multi-project collection of small standalone web apps and games. No build step required.
 
-1. Jakarta, Indonesia
-2. Dhaka, Bangladesh
-3. Tokyo, Japan
-4. New Delhi, India
-5. Shanghai, China
+## Projects
 
-For each city it shows the current temperature, feels-like temperature, conditions, today's
-high/low, humidity, wind, precipitation, sunrise/sunset, live local time and a 5-day forecast.
-You can switch between °C and °F (your choice is remembered), and the data refreshes every 10 minutes.
+| Project | Description | Entry Point |
+| --- | --- | --- |
+| [**Megacity Weather**](megacity-weather/) | Live weather dashboard for the world's five most populated cities using the keyless Open-Meteo API. | [`megacity-weather/index.html`](megacity-weather/index.html) |
+| [**HAIRPIN // Top-Down Drift**](hairpin-drift/) | Tactile top-down touge drifting game with 240 Hz physics, procedural Web Audio SFX, tire marks, and ghost replay. | [`hairpin-drift/index.html`](hairpin-drift/index.html) |
 
-Weather comes from [Open-Meteo](https://open-meteo.com/), which is free and needs no API key.
+## Repository Structure
 
-![Screenshot (sample data)](preview.png)
+```text
+Awesome-Repo/
+├── index.html              # Project hub landing page
+├── README.md
+├── megacity-weather/       # Live weather web app
+│   ├── README.md
+│   ├── index.html
+│   ├── app.js
+│   ├── style.css
+│   ├── megacity-weather.html
+│   └── preview.png
+└── hairpin-drift/          # Top-down drifting game
+    ├── README.md
+    └── index.html
+```
 
-## Run it
+## Run Locally
 
-There is no build step. Serve the folder with any static server, for example:
+Serve the repository root with any static HTTP server to browse all projects from the hub page:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. Opening `index.html` directly also works in most browsers.
-
-`megacity-weather.html` is the same app bundled into a single file, so you can open it with a double-click.
-
-## Changing the cities
-
-Edit the `CITIES` array at the top of `app.js`.
+Then open `http://localhost:8000` (or open any project's `index.html` directly).
